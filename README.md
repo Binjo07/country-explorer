@@ -18,7 +18,7 @@ A React + TypeScript app that fetches 250 countries from a public API and displa
 React 19, TypeScript, Vite
 
 ## Live
-https://country-explorer.pages.dev
+[https://country-explorer.pages.dev](https://country-explorer.olatunjiolabinjo55.workers.dev/)
 
 ## Getting Started
 npm install
