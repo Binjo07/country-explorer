@@ -15,7 +15,6 @@ export function StatsCard({total, filtered}: StatsCardProps){
         return acc + item.population
      },0)
     const filteredRegions = new Set(filtered.map(c=> c.region)).size
-    const regionsCount = new Set(total.map(c=> c.region)).size
     const totalRegions = new Set(total.map(c=> c.region)).size
     return(
 <div className="stats-row">
